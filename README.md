@@ -1,6 +1,6 @@
 # Generador de Audiolibros para Unidades de Materia
 
-Skill para generar audiolibros a partir de fuentes académicas de una materia usando IA agéntica.
+Skill para Claude Code, u otros proveedores, para generar audiolibros a partir de fuentes académicas de una materia usando IA agéntica.
 
 ## Uso
 
